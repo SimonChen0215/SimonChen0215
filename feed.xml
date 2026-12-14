@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+<title>Macquarie 面试说辞</title>
+<link>https://podcasts.apple.com/us/podcast/id6847329741</link>
+<language>en-au</language>
+<description>Simon 的 Macquarie Analytics Engineer 面试英文说辞，纯听循环版。</description>
+<itunes:author>Simon</itunes:author>
+<itunes:category text="Education"><itunes:category text="Careers"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://github.com/SimonChen0215.png?size=1400"/>
+<item>
+<title>Macquarie 面试说辞 · Allen 校准版慢速纯听</title>
+<description>按 Allen 2026-12-14 校准后的定稿朗读：cleansing 先行、PII 与 metadata、live coding 意识，并保留 cloud 证据、Kimball/Inmon 与 JD 迁移证据。</description>
+<pubDate>Mon, 14 Dec 2026 11:42:18 GMT</pubDate>
+<enclosure url="https://muse.ai/podcasts/media/1313379111865825/310c1c86-1633-4321-bc10-d6ad15b4d7ab/ep-77d27449-fbb4-4258-83e2-398ee969faf4.mp3" length="15153342" type="audio/mpeg"/>
+<guid isPermaLink="false">63363eb3-6693-4907-8bda-c5fc2d295321</guid>
+<itunes:duration>1261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
