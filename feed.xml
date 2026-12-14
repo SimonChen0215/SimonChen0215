@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
 <channel>
 <title>Macquarie 面试说辞</title>
-<link>https://podcasts.apple.com/us/podcast/id6847329741</link>
+<link>https://podcasts.apple.com/us/podcast/id6847341172</link>
 <language>en-au</language>
 <description>Simon 的 Macquarie Analytics Engineer 面试英文说辞，纯听循环版。</description>
 <itunes:author>Simon</itunes:author>
 <itunes:category text="Education"><itunes:category text="Careers"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://placehold.co/3000x3000/0f3b57/ffffff/jpg?text=Macquarie"/>
+<itunes:image href="https://dummyimage.com/3000x3000/0f3b57/ffffff.jpg&text=Macquarie"/>
 <item>
 <title>Macquarie 面试说辞 · Allen 校准版慢速纯听</title>
 <description>按 Allen 2026-12-14 校准后的定稿朗读：cleansing 先行、PII 与 metadata、live coding 意识，并保留 cloud 证据、Kimball/Inmon 与 JD 迁移证据。</description>
